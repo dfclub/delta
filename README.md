@@ -7,7 +7,7 @@
 
 | 用途 | 地址 | 状态 |
 | --- | --- | --- |
-| **唯一公网入口（GitHub Pages）** | <https://dfclub.github.io/delta/> | 稳定，关机也能访问 |
+| **唯一公网入口（GitHub Pages）** | <https://dfclub.us.ci/delta/> | 稳定，关机也能访问 |
 | 本地预览 | <http://127.0.0.1:8081/> | 仅本机，不上公网 |
 | 计划中（自定义域名） | <https://delta.dfclub.eu.org/> | 等 eu.org 人工审核，暂不可用 |
 | 历史地址（Cloudflare Worker） | <https://delta.dfclub.workers.dev/> | 国内 DNS 污染，已废弃 |
@@ -26,7 +26,7 @@
 | 路径 | 内容 |
 | --- | --- |
 | `index.html` | 首页（打粥社 · 三角洲行动工作室） |
-| `home.html` | 「我们的官网 · 站点入口」导航页（多地址汇总，与根站 <https://dfclub.github.io/> 同款） |
+| `home.html` | 「我们的官网 · 站点入口」导航页（多地址汇总，与根站 <https://dfclub.us.ci/> 同款） |
 | `gallery.html` | 画廊页，281 张卡片，前端分页（每页 12 张）+ 文件名搜索 |
 | `team.html` | 团队成员页 |
 | `log.html` | 网站日志页，改动按时间倒序记录 |
